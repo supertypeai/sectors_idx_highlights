@@ -1,0 +1,485 @@
+{
+    "market_cap_history": [
+        {
+            "date": "2026-12-21T00:00:00",
+            "market_cap": 8664444143106508.0,
+            "pct_change": "null",
+            "market_cap_ffill": 8664444143106508.0
+        },
+        {
+            "date": "2026-12-22T00:00:00",
+            "market_cap": 8666470568192557.0,
+            "pct_change": 0.02,
+            "market_cap_ffill": 8666470568192557.0
+        },
+        {
+            "date": "2026-12-23T00:00:00",
+            "market_cap": 8635160120813206.0,
+            "pct_change": -0.36,
+            "market_cap_ffill": 8635160120813206.0
+        },
+        {
+            "date": "2026-12-24T00:00:00",
+            "market_cap": "null",
+            "pct_change": 0.0,
+            "market_cap_ffill": "null"
+        },
+        {
+            "date": "2026-12-25T00:00:00",
+            "market_cap": "null",
+            "pct_change": 0.0,
+            "market_cap_ffill": "null"
+        }
+    ],
+    "weekly_market_cap_changes": {
+        "mcap_start": 8664444143106508.0,
+        "mcap_end": 8635160120813206.0
+    },
+    "top_gainers_losers": [
+        {
+            "symbol": "PKPK.JK",
+            "mcap_start": 7290000000000.0,
+            "mcap_end": 8490000000000.0
+        },
+        {
+            "symbol": "VICI.JK",
+            "mcap_start": 6573840000000.0,
+            "mcap_end": 7613580000000.0
+        },
+        {
+            "symbol": "SINI.JK",
+            "mcap_start": 9469687500000.0,
+            "mcap_end": 10942750000000.0
+        },
+        {
+            "symbol": "PTRO.JK",
+            "mcap_start": 22088449500000.0,
+            "mcap_end": 25215125000000.0
+        },
+        {
+            "symbol": "RATU.JK",
+            "mcap_start": 8959677540000.0,
+            "mcap_end": 10181451750000.0
+        },
+        {
+            "symbol": "PACK.JK",
+            "mcap_start": 9971114189820.0,
+            "mcap_end": 8127239273650.0
+        },
+        {
+            "symbol": "MORA.JK",
+            "mcap_start": 40130321898240.0,
+            "mcap_end": 37263870334080.0
+        },
+        {
+            "symbol": "LIFE.JK",
+            "mcap_start": 13230000000000.0,
+            "mcap_end": 12285000000000.0
+        },
+        {
+            "symbol": "WSKT.JK",
+            "mcap_start": 5818975017232.0,
+            "mcap_end": 5415679719008.0
+        },
+        {
+            "symbol": "RLCO.JK",
+            "mcap_start": 5843750000000.0,
+            "mcap_end": 5500000000000.0
+        }
+    ],
+    "indices_changes": [
+        {
+            "index_code": "IDXBUMN20",
+            "start_price": 284.064,
+            "end_price": 283.257
+        },
+        {
+            "index_code": "LQ45",
+            "start_price": 546.135,
+            "end_price": 545.225
+        },
+        {
+            "index_code": "JII70",
+            "start_price": 113.288,
+            "end_price": 112.915
+        }
+    ],
+    "sectors_changes": [
+        {
+            "sub_sector": "Household Goods",
+            "total_market_cap": 18225708715458.0,
+            "mcap_change_1w": 8.26,
+            "mcap_change_1y": 65.71,
+            "mcap_change_ytd": 65.71
+        },
+        {
+            "sub_sector": "Food & Staples Retailing",
+            "total_market_cap": 73682266778274.0,
+            "mcap_change_1w": 5.79,
+            "mcap_change_1y": -38.51,
+            "mcap_change_ytd": -38.51
+        },
+        {
+            "sub_sector": "Transportation",
+            "total_market_cap": 24758893083980.0,
+            "mcap_change_1w": -5.56,
+            "mcap_change_1y": -54.07,
+            "mcap_change_ytd": -54.07
+        }
+    ],
+    "ipo_this_week": [],
+    "upcoming_dividends": [
+        {
+            "symbol": "CITA.JK",
+            "ex_date": "2026-12-21",
+            "payment_date": "2026-12-30",
+            "dividend_amount": 116.0,
+            "dividend_yield": 4.2
+        },
+        {
+            "symbol": "NCKL.JK",
+            "ex_date": "2026-12-21",
+            "payment_date": "2026-12-30",
+            "dividend_amount": 29.35,
+            "dividend_yield": 4.45
+        },
+        {
+            "symbol": "RDTX.JK",
+            "ex_date": "2026-12-23",
+            "payment_date": "2027-01-13",
+            "dividend_amount": 11.5,
+            "dividend_yield": 2.07
+        },
+        {
+            "symbol": "AMAR.JK",
+            "ex_date": "2026-12-29",
+            "payment_date": "2027-01-15",
+            "dividend_amount": 2.28,
+            "dividend_yield": 1.41
+        },
+        {
+            "symbol": "GDST.JK",
+            "ex_date": "2026-12-29",
+            "payment_date": "2027-01-15",
+            "dividend_amount": 5.2,
+            "dividend_yield": 5.98
+        },
+        {
+            "symbol": "LPIN.JK",
+            "ex_date": "2026-12-29",
+            "payment_date": "2027-01-13",
+            "dividend_amount": 68.0,
+            "dividend_yield": 11.43
+        },
+        {
+            "symbol": "BBRI.JK",
+            "ex_date": "2027-01-04",
+            "payment_date": "2027-01-15",
+            "dividend_amount": 140.0,
+            "dividend_yield": 4.68
+        },
+        {
+            "symbol": "BMRI.JK",
+            "ex_date": "2027-01-04",
+            "payment_date": "2027-01-15",
+            "dividend_amount": 129.0,
+            "dividend_yield": 3.27
+        },
+        {
+            "symbol": "IMPC.JK",
+            "ex_date": "2027-01-04",
+            "payment_date": "2027-01-15",
+            "dividend_amount": 4.4,
+            "dividend_yield": 0.58
+        },
+        {
+            "symbol": "KDSI.JK",
+            "ex_date": "2027-01-07",
+            "payment_date": "2027-01-20",
+            "dividend_amount": 25.0,
+            "dividend_yield": 5.41
+        }
+    ],
+    "stock_split_upcoming": [
+        {
+            "symbol": "PKPK.JK",
+            "date": "2026-12-29",
+            "split_ratio": 10.0
+        }
+    ],
+    "corporate_action_compilation": [
+        {
+            "date": "2026-12-21",
+            "ipo": 0,
+            "div": 2,
+            "split": 0,
+            "total": 2
+        },
+        {
+            "date": "2026-12-22",
+            "ipo": 0,
+            "div": 0,
+            "split": 0,
+            "total": 0
+        },
+        {
+            "date": "2026-12-23",
+            "ipo": 0,
+            "div": 1,
+            "split": 0,
+            "total": 1
+        },
+        {
+            "date": "2026-12-24",
+            "ipo": 0,
+            "div": 0,
+            "split": 0,
+            "total": 0
+        },
+        {
+            "date": "2026-12-25",
+            "ipo": 0,
+            "div": 0,
+            "split": 0,
+            "total": 0
+        }
+    ],
+    "company_tags": {
+        "52-w-low": [
+            "ADMR.JK",
+            "BNGA.JK",
+            "DCII.JK",
+            "MORA.JK",
+            "PANI.JK"
+        ],
+        "90-d-high": [
+            "MEGA.JK"
+        ],
+        "90-d-low": [
+            "ADMR.JK",
+            "BNGA.JK",
+            "DCII.JK",
+            "MORA.JK",
+            "PANI.JK",
+            "PGUN.JK"
+        ],
+        "dividend-increase-5y": [
+            "AMRT.JK",
+            "ANTM.JK",
+            "BNGA.JK"
+        ],
+        "dividend-yield-ttm-above-5-percent": [
+            "AADI.JK",
+            "ADRO.JK",
+            "AMRT.JK",
+            "ANTM.JK",
+            "ASII.JK",
+            "BBCA.JK",
+            "BBNI.JK",
+            "BBRI.JK",
+            "BMRI.JK",
+            "BNGA.JK",
+            "GEMS.JK",
+            "HMSP.JK",
+            "ISAT.JK",
+            "MEGA.JK",
+            "NCKL.JK",
+            "PGAS.JK",
+            "TLKM.JK",
+            "UNTR.JK",
+            "UNVR.JK"
+        ],
+        "esg-under-25": [
+            "BBCA.JK",
+            "BBNI.JK",
+            "BBRI.JK",
+            "BDMN.JK",
+            "BMRI.JK",
+            "BNGA.JK",
+            "BREN.JK",
+            "BRIS.JK",
+            "IMPC.JK",
+            "INCO.JK",
+            "PGAS.JK",
+            "TLKM.JK",
+            "TPIA.JK",
+            "UNVR.JK"
+        ],
+        "insider-1-month-buy": [
+            "AADI.JK",
+            "BMRI.JK",
+            "EMAS.JK",
+            "IMPC.JK"
+        ],
+        "insider-1-month-sell": [
+            "MPRO.JK"
+        ],
+        "invested-by-danantara": [
+            "BBNI.JK",
+            "BBRI.JK",
+            "BMRI.JK",
+            "TLKM.JK"
+        ],
+        "last-volume-above-10d-volume-average": [
+            "ASII.JK",
+            "BDMN.JK",
+            "BREN.JK",
+            "BRPT.JK",
+            "CASA.JK",
+            "CDIA.JK",
+            "CUAN.JK",
+            "DNET.JK",
+            "DSSA.JK",
+            "NCKL.JK",
+            "SRAJ.JK",
+            "TPIA.JK",
+            "UNVR.JK"
+        ],
+        "public-float-over-50": [
+            "BUMI.JK",
+            "MDKA.JK",
+            "SMMA.JK"
+        ],
+        "public-float-under-25": [
+            "ADMR.JK",
+            "BDMN.JK",
+            "BNGA.JK",
+            "BNLI.JK",
+            "BREN.JK",
+            "BRIS.JK",
+            "BYAN.JK",
+            "CDIA.JK",
+            "CUAN.JK",
+            "DCII.JK",
+            "DNET.JK",
+            "DSSA.JK",
+            "EMAS.JK",
+            "GEMS.JK",
+            "HMSP.JK",
+            "ICBP.JK",
+            "IMPC.JK",
+            "INCO.JK",
+            "ISAT.JK",
+            "MORA.JK",
+            "MPRO.JK",
+            "NCKL.JK",
+            "PANI.JK",
+            "PGUN.JK",
+            "SRAJ.JK",
+            "SUPR.JK",
+            "UNVR.JK"
+        ],
+        "single-entity-holding-70": [
+            "ADMR.JK",
+            "BDMN.JK",
+            "BNGA.JK",
+            "SUPR.JK",
+            "UNVR.JK"
+        ],
+        "top-20-institution-buying": [
+            "ADMR.JK",
+            "ANTM.JK",
+            "BUMI.JK",
+            "HMSP.JK",
+            "ICBP.JK",
+            "INCO.JK",
+            "PGAS.JK"
+        ],
+        "top-20-institution-selling": [
+            "ADRO.JK",
+            "AMMN.JK",
+            "AMRT.JK",
+            "ASII.JK",
+            "BBCA.JK",
+            "BBRI.JK",
+            "BMRI.JK",
+            "BREN.JK",
+            "BRIS.JK",
+            "INDF.JK",
+            "ISAT.JK",
+            "KLBF.JK",
+            "TLKM.JK",
+            "UNVR.JK"
+        ],
+        "top-3-nipe-per-sectors": [
+            "CDIA.JK",
+            "DCII.JK",
+            "SMMA.JK"
+        ],
+        "top-30-yoy-earning-growth": [
+            "AADI.JK",
+            "ADMR.JK",
+            "ADRO.JK",
+            "ANTM.JK",
+            "BBCA.JK",
+            "BBRI.JK",
+            "BUMI.JK",
+            "DSSA.JK",
+            "GEMS.JK",
+            "ICBP.JK",
+            "INDF.JK",
+            "MBMA.JK",
+            "NCKL.JK"
+        ],
+        "top-30-yoy-revenue-growth": [
+            "ADMR.JK",
+            "AMMN.JK"
+        ],
+        "top-30-yoy-ttm-earning-growth": [
+            "AMMN.JK",
+            "BUMI.JK"
+        ],
+        "top-30-yoy-ttm-revenue-growth": [
+            "ADRO.JK",
+            "AMMN.JK",
+            "CASA.JK"
+        ],
+        "top-90d-transaction-value": [
+            "AADI.JK",
+            "ADRO.JK",
+            "AMMN.JK",
+            "ANTM.JK",
+            "ASII.JK",
+            "BBCA.JK",
+            "BBNI.JK",
+            "BBRI.JK",
+            "BMRI.JK",
+            "BREN.JK",
+            "BRIS.JK",
+            "BRPT.JK",
+            "BUMI.JK",
+            "CUAN.JK",
+            "DSSA.JK",
+            "ISAT.JK",
+            "MDKA.JK",
+            "TLKM.JK",
+            "TPIA.JK",
+            "UNTR.JK"
+        ],
+        "top-90d-transaction-volume": [
+            "BBCA.JK",
+            "BBRI.JK",
+            "BMRI.JK",
+            "BRPT.JK",
+            "BUMI.JK",
+            "CUAN.JK",
+            "DSSA.JK",
+            "TLKM.JK"
+        ],
+        "top-ten-1y-laggards": [
+            "MORA.JK"
+        ],
+        "upcoming-dividend": [
+            "BBRI.JK",
+            "BMRI.JK",
+            "IMPC.JK"
+        ],
+        "ytd-low": [
+            "ADMR.JK",
+            "BNGA.JK",
+            "DCII.JK",
+            "MORA.JK",
+            "PANI.JK"
+        ]
+    }
+}
